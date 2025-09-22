@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JP Fueling Station</title>
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="logo">
+    <img src="logo.png" alt="JP Logo">
+    <h1>JP Fuel Station</h1>
+  </div>
+
+  <!-- Hamburger Menu Button -->
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <!-- Navigation Menu -->
+  <nav id="navbar">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="sales.html">Attendant Sales</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+</header>
+  <!-- HERO -->
+  <section class="hero" id="home" role="region" aria-label="Hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1>Fueling your journey with trust and accuracy</h1>
+      <p class="lead">Reliable attendants — accurate meters — friendly service.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#about" id="learn-more-btn">Get Started</a>
+        <a class="btn btn-ghost" href="#calculator">Open Calculator</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container two-col">
+      <div class="about-text">
+        <h2>About Us</h2>
+        <p>JP Fueling Station provides dependable fueling services with a focus on accuracy, safety and customer care. Our attendants are trained to keep records of meter readings, ensure correct dispensing, and help you with quick, courteous service.</p>
+        <ul class="about-bullets">
+          <li>Accurate meter tracking</li>
+          <li>Quick, friendly service</li>
+          <li>Transparent pricing</li>
+        </ul>
+      </div>
+
+      <div class="about-media">
+        <!-- Placeholder image - replace with your imagery -->
+        <img src="https://images.unsplash.com/photo-1581091215367-59ab6e74ef1b?auto=format&fit=crop&w=900&q=60" alt="Fuel station" />
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section section-dark" id="services">
+    <div class="container">
+      <h2 class="center">Our Services</h2>
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="icon">⛽</div>
+          <h3>Fueling</h3>
+          <p>Fast and accurate fueling from trained attendants.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="icon">🛢️</div>
+          <h3>Oil Checks</h3>
+          <p>Basic checks to help keep your engine healthy.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="icon">🚗</div>
+          <h3>Car Wash</h3>
+          <p>Quick exterior washes to keep your car looking sharp.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS & CONTACT -->
+  <section class="section" id="testimonials">
+    <div class="container two-grid">
+      <div>
+        <h2>Testimonials</h2>
+        <div class="testimonial">
+          <p class="quote">“Great service — always accurate and friendly. Highly recommended.”</p>
+          <p class="who">— John Doe</p>
+        </div>
+
+        <div class="testimonial">
+          <p class="quote">“I rely on JP for quick stops throughout the week. Reliable attendants and accurate meters.”</p>
+          <p class="who">— Jane Smith</p>
+        </div>
+      </div>
+
+      <aside id="contact" class="contact-card" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <form id="contact-form" class="contact-form" novalidate>
+          <label class="sr-only" for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+
+          <label class="sr-only" for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="Email address" required>
+
+          <label class="sr-only" for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Message" required></textarea>
+
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+
+        <div class="contact-info">
+          <p class="phone">📞 123-456-7890</p>
+          <p class="location">📍 123 Main St, Accra</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> JP Fueling Station. All rights reserved.</p>
+      <div class="social">
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
